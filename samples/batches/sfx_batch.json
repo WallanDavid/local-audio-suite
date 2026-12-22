@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sfx_laser_01",
+    "prompt": "sci-fi laser beam zap",
+    "duration_sec": 0.9,
+    "seed": 301
+  },
+  {
+    "id": "sfx_whoosh_02",
+    "prompt": "fast air whoosh transition",
+    "duration_sec": 1.1,
+    "seed": 302
+  },
+  {
+    "id": "sfx_chime_03",
+    "prompt": "clean UI notification chime",
+    "duration_sec": 1.0,
+    "seed": 303
+  }
+]

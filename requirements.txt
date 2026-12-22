@@ -1,0 +1,5 @@
+numpy>=1.26.0
+soundfile>=0.12.1
+pyloudnorm>=0.1.1
+# Optional real TTS backend (Apache-2.0 weights):
+# kokoro>=0.9.4

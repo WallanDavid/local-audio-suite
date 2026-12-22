@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-12-22T00:09:22.949037+00:00",
+  "count": 1,
+  "items": [
+    {
+      "id": "music_loop_01",
+      "pipeline": "music",
+      "input": "warm ambient lo-fi background loop for coding video",
+      "model": "dsp-polyphonic-loop-v1",
+      "source": "local://audio_suite/pipelines/music.py",
+      "license": "MIT",
+      "seed": 202,
+      "sample_rate": 24000,
+      "duration_sec": 16.0,
+      "target_lufs": -14.0,
+      "lufs_before": -17.745,
+      "lufs_after": -14.0,
+      "runtime_sec": 0.0958,
+      "output_file": "music_loop_01.wav"
+    }
+  ]
+}

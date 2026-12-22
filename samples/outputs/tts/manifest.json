@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-12-22T00:09:21.800266+00:00",
+  "count": 1,
+  "items": [
+    {
+      "id": "tts_intro_01",
+      "pipeline": "tts",
+      "input": "Welcome to the offline local audio suite. Every track is normalized to minus fourteen LUFS.",
+      "model": "mock-formant-tts-v1",
+      "source": "local://audio_suite/pipelines/tts.py",
+      "license": "MIT",
+      "seed": 101,
+      "sample_rate": 24000,
+      "duration_sec": 4.2,
+      "target_lufs": -14.0,
+      "lufs_before": -19.783,
+      "lufs_after": -14.0,
+      "runtime_sec": 0.0158,
+      "output_file": "tts_intro_01.wav"
+    }
+  ]
+}
